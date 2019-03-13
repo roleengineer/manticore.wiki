@@ -47,6 +47,7 @@ Proposed scenario:
 first input.
 
 **Hints:**
+
 Recall from Getting Throwing Path that the value returned by the last transaction can be accessed through:
 
         `state.platform.transactions[-1].return_data`
