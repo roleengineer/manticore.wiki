@@ -7,10 +7,10 @@ The second part is exercise to solve.
 
 **Table of contents:**
 - [Requirements](#requirements)
-- [Running under Manticore](https://github.com/trailofbits/manticore/wiki/Tutorial:-Running-under-Manticore)
-- [How to get throwing path](https://github.com/trailofbits/manticore/wiki/Tutorial:-Getting-Throwing-Path)
-- [How to add constraints](https://github.com/trailofbits/manticore/wiki/Tutorial:-Adding-Constraints)
-- [Exercise](https://github.com/trailofbits/manticore/wiki/Tutorial:-Exercise)
+- [Running under Manticore](https://github.com/roleengineer/manticore/wiki/Tutorial:-Running-under-Manticore)
+- [How to get throwing path](https://github.com/roleengineer/manticore/wiki/Tutorial:-Getting-Throwing-Path)
+- [How to add constraints](https://github.com/roleengineer/manticore/wiki/Tutorial:-Adding-Constraints)
+- [Exercise](https://github.com/roleengineer/manticore/wiki/Tutorial:-Exercise)
 
 Join the team on Slack at: https://empireslacking.herokuapp.com/ #ethereum
 
