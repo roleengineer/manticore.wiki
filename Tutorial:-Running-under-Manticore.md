@@ -13,7 +13,7 @@ All the paths given in this tutorial are relative to `/home/ethsec/workshops/Aut
 
 We will see how to explore a smart contract with the Manticore API. The target is the following smart contract (*[examples/example.sol](https://github.com/trailofbits/publications/blob/master/workshops/Automated%20Smart%20Contracts%20Audit%20-%20TruffleCon%202018/manticore/examples/example.sol)*):
 
-```
+```Solidity
 pragma solidity >=0.4.24 <0.6.0;
 contract Simple {
     function f(uint a) payable public{
